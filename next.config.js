@@ -21,7 +21,6 @@ const nextConfig = {
   poweredByHeader: false,
   productionBrowserSourceMaps: false,
   reactStrictMode: true,
- 
   trailingSlash: false,
   images: {
     remotePatterns: [

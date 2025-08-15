@@ -9,9 +9,8 @@ import {
 } from '@heroicons/react/24/outline';
 
 import GithubIcon from '../components/Icon/GithubIcon';
-import InstagramIcon from '../components/Icon/InstagramIcon';
 import LinkedInIcon from '../components/Icon/LinkedInIcon';
-import StackOverflowIcon from '../components/Icon/StackOverflowIcon';
+// import StackOverflowIcon from '../components/Icon/StackOverflowIcon';
 import TwitterIcon from '../components/Icon/TwitterIcon';
 import heroImage from '../images/header-background.webp';
 import porfolioImage1 from '../images/portfolio/portfolio-1.jpg';
@@ -44,8 +43,8 @@ import {
  * Page meta data
  */
 export const homePageMeta: HomepageMeta = {
-  title: 'React Resume Template',
-  description: "Example site built with Tim Baker's react resume template",
+  title: 'Resume',
+  description: "Resume of Ajay",
 };
 
 /**
@@ -73,18 +72,19 @@ export const heroData: Hero = {
   description: (
     <>
       <p className="prose-sm text-stone-200 sm:prose-base lg:prose-lg">
-        A Pondicherry-based Associate Software Developer with experience in building modern web applications. I previously worked at Capgemini, contributing to the development of enterprise-grade software solutions.
+        A Pondicherry-based <strong>Associate Software Developer</strong> with experience in building modern web applications.
+        I previously worked at Capgemini, contributing to the development of enterprise-grade software solutions.
       </p>
       <p className="prose-sm text-stone-200 sm:prose-base lg:prose-lg">
-        In my free time time, you can catch me training in <strong className="text-stone-100">Muay Thai</strong>,
-        plucking my <strong className="text-stone-100">banjo</strong>, or exploring beautiful{' '}
-        <strong className="text-stone-100">Vancouver Island</strong>.
+        Currently, I’m exploring new opportunities and sharpening my skills in full stack development,
+        with a strong focus on <strong className="text-stone-100">React, backend integrations,</strong> and real-world problem-solving. In my free time,
+        you’ll find me reading books, learning new technologies, and staying active through sports.
       </p>
     </>
   ),
   actions: [
     {
-      href: '/assets/resume.pdf',
+      href: '/assets/AVG.pdf',
       text: 'Resume',
       primary: true,
       Icon: ArrowDownTrayIcon,
@@ -102,16 +102,14 @@ export const heroData: Hero = {
  */
 export const aboutData: About = {
   profileImageSrc: profilepic,
-  description: `Use this bio section as your way of describing yourself and saying what you do, what technologies you like
-  to use or feel most comfortable with, describing your personality, or whatever else you feel like throwing
-  in.`,
+  description: `I'm a passionate frontend developer who enjoys building clean, responsive, and user-friendly interfaces using React and modern web technologies. I thrive in collaborative environments, love solving real-world UI/UX challenges, and constantly aim to improve my skills. Whether it’s crafting smooth interactions or optimizing performance, I focus on delivering meaningful digital experiences.`,
   aboutItems: [
-    {label: 'Location', text: 'Victoria, BC', Icon: MapIcon},
-    {label: 'Age', text: '29', Icon: CalendarIcon},
-    {label: 'Nationality', text: 'Canadian / Irish', Icon: FlagIcon},
-    {label: 'Interests', text: 'Motorcycles, Muay Thai, Banjos', Icon: SparklesIcon},
-    {label: 'Study', text: 'University of Victoria', Icon: AcademicCapIcon},
-    {label: 'Employment', text: 'Instant Domains, inc.', Icon: BuildingOffice2Icon},
+    {label: 'Location', text: 'Pondicherry', Icon: MapIcon},
+    {label: 'Age', text: '25', Icon: CalendarIcon},
+    {label: 'Nationality', text: 'Indian', Icon: FlagIcon},
+    {label: 'Interests', text: 'Books, Sports', Icon: SparklesIcon},
+    {label: 'Study', text: 'Pondicherry University', Icon: AcademicCapIcon},
+    {label: 'Employment', text: 'Capgemini', Icon: BuildingOffice2Icon},
   ],
 };
 
@@ -124,16 +122,13 @@ export const skills: SkillGroup[] = [
     skills: [
       {
         name: 'English',
-        level: 10,
+        level: 9,
       },
       {
-        name: 'French',
-        level: 4,
+        name: 'Tamil',
+        level: 9,
       },
-      {
-        name: 'Spanish',
-        level: 3,
-      },
+     
     ],
   },
   {
@@ -148,8 +143,8 @@ export const skills: SkillGroup[] = [
         level: 7,
       },
       {
-        name: 'GraphQL',
-        level: 6,
+        name: 'Bootstrap',
+        level: 7,
       },
     ],
   },
@@ -161,30 +156,23 @@ export const skills: SkillGroup[] = [
         level: 8,
       },
       {
-        name: 'Rust',
-        level: 5,
+        name: 'Python',
+        level: 8,
       },
       {
-        name: 'Golang',
-        level: 4,
+        name: 'Django/Flask',
+        level: 7,
       },
     ],
   },
   {
-    name: 'Mobile development',
+    name: 'Database Management',
     skills: [
       {
-        name: 'React Native',
-        level: 9,
+        name: 'MySQL',
+        level: 8,
       },
-      {
-        name: 'Flutter',
-        level: 4,
-      },
-      {
-        name: 'Swift',
-        level: 3,
-      },
+      
     ],
   },
 ];
@@ -266,42 +254,28 @@ export const portfolioItems: PortfolioItem[] = [
  */
 export const education: TimelineItem[] = [
   {
-    date: 'April 2007',
-    location: 'Clown college',
-    title: 'Masters in Beer tasting',
-    content: <p>Describe your experience at school, what you learned, what useful skills you have acquired etc.</p>,
+    date: 'Aug 2017 - Sep 2021',
+    location: 'Rajiv Gandhi College of Engineering',
+    title: 'Bachelor of Electronics and Communication Engineering',
+    content: <p>Completed B.E. in Electronics and Communication Engineering from Rajiv Gandhi College of Engineering (2017–2021), building a strong foundation in circuits, embedded systems, and programming.</p>,
   },
-  {
-    date: 'March 2003',
-    location: 'School of Business',
-    title: 'What did you study 101',
-    content: <p>Describe your experience at school, what you learned, what useful skills you have acquired etc.</p>,
-  },
+ 
 ];
 
 export const experience: TimelineItem[] = [
   {
-    date: 'March 2010 - Present',
-    location: 'Awesome Development Company',
-    title: 'Senior UX Engineer',
+    date: 'Jan 2022 - Sep 2024',
+    location: 'Capgemini (Chennai)',
+    title: 'Associate',
     content: (
       <p>
-        Describe work, special projects, notable achievements, what technologies you have been working with, and
-        anything else that would be useful for an employer to know.
+       Worked as an Associate Developer on enterprise-level applications using React.js for the frontend and Node.js with Express for backend services. Built reusable UI components, integrated RESTful APIs, and contributed to scalable backend modules using MySQL. Also have working knowledge of Python frameworks like Django and Flask, enhancing flexibility in backend development.
+
+.
       </p>
     ),
   },
-  {
-    date: 'March 2007 - February 2010',
-    location: 'Garage Startup Studio',
-    title: 'Junior bug fixer',
-    content: (
-      <p>
-        Describe work, special projects, notable achievements, what technologies you have been working with, and
-        anything else that would be useful for an employer to know.
-      </p>
-    ),
-  },
+  
 ];
 
 /**
@@ -311,19 +285,12 @@ export const testimonial: TestimonialSection = {
   imageSrc: testimonialImage,
   testimonials: [
     {
-      name: 'John Doe',
-      text: 'Use this as an opportunity to promote what it is like to work with you. High value testimonials include ones from current or past co-workers, managers, or from happy clients.',
-      image: 'https://cloudflare-ipfs.com/ipfs/Qmd3W5DuhgHirLHGVixi6V76LhCkZUz6pnFt5AJBiyvHye/avatar/169.jpg',
+      name: 'Priya Sharma',
+      text: 'Ajay is a dedicated developer who consistently delivers high-quality work. His attention to detail and willingness to learn new technologies make him a valuable team member.',
     },
     {
-      name: 'Jane Doe',
-      text: 'Here you should write some nice things that someone has said about you. Encourage them to be specific and include important details (notes about a project you were on together, impressive quality produced, etc).',
-      image: 'https://cloudflare-ipfs.com/ipfs/Qmd3W5DuhgHirLHGVixi6V76LhCkZUz6pnFt5AJBiyvHye/avatar/14.jpg',
-    },
-    {
-      name: 'Someone else',
-      text: 'Add several of these, and keep them as fresh as possible, but be sure to focus on quality testimonials with strong highlights of your skills/work ethic.',
-      image: 'https://cloudflare-ipfs.com/ipfs/Qmd3W5DuhgHirLHGVixi6V76LhCkZUz6pnFt5AJBiyvHye/avatar/69.jpg',
+      name: 'Rahul Verma',
+      text: 'Working with Ajay was a great experience. He is proactive, communicates clearly, and always strives to improve both himself and the project.',
     },
   ],
 };
@@ -334,27 +301,23 @@ export const testimonial: TestimonialSection = {
 
 export const contact: ContactSection = {
   headerText: 'Get in touch.',
-  description: 'Here is a good spot for a message to your readers to let them know how best to reach out to you.',
+  description: 'I am currently looking for new opportunities. If you have a project that you think I would be a good fit for, please reach out to me.',
   items: [
     {
       type: ContactType.Email,
-      text: 'reachout@timbaker.me',
-      href: 'mailto:reachout@timbaker.me',
+      text: 'ajaygv26@gmail.com',
+      href: 'mailto:ajaygv26@gmail.com',
     },
     {
       type: ContactType.Location,
-      text: 'Victoria BC, Canada',
-      href: 'https://www.google.ca/maps/place/Victoria,+BC/@48.4262362,-123.376775,14z',
+      text: 'Pondicherry, India',
+      href: 'https://www.google.ca/maps/place/Pondicherry,+India',
     },
-    {
-      type: ContactType.Instagram,
-      text: '@tbakerx',
-      href: 'https://www.instagram.com/tbakerx/',
-    },
+
     {
       type: ContactType.Github,
-      text: 'tbakerx',
-      href: 'https://github.com/tbakerx',
+      text: 'ajaygv26',
+      href: 'https://github.com/ajaygv',
     },
   ],
 };
@@ -363,9 +326,7 @@ export const contact: ContactSection = {
  * Social items
  */
 export const socialLinks: Social[] = [
-  {label: 'Github', Icon: GithubIcon, href: 'https://github.com/tbakerx'},
-  {label: 'Stack Overflow', Icon: StackOverflowIcon, href: 'https://stackoverflow.com/users/8553186/tim-baker'},
-  {label: 'LinkedIn', Icon: LinkedInIcon, href: 'https://www.linkedin.com/in/timbakerx/'},
-  {label: 'Instagram', Icon: InstagramIcon, href: 'https://www.instagram.com/reactresume/'},
-  {label: 'Twitter', Icon: TwitterIcon, href: 'https://twitter.com/TimBakerx'},
+  {label: 'Github', Icon: GithubIcon, href: 'https://github.com/ajaygv'},
+  {label: 'LinkedIn', Icon: LinkedInIcon, href: 'https://www.linkedin.com/in/ajayportfolio/'},
+  {label: 'Twitter', Icon: TwitterIcon, href: 'https://twitter.com/ajaygv26'},
 ];
